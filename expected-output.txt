@@ -1,0 +1,30 @@
+=== Part A ===
+0 - Alex Morgan (Class of 2028)
+1. AP Computer Science A | Computer Science | Mr. Gorton | Room 107
+2. Precalculus | Math | Mr. Nam | Room 202
+3. American Literature | English | Ms. Wilner | Room 301
+4. US History | History | Mr. Latham | Room 402
+5. Physics | Science | Dr. Dixon | Room 208
+
+1 - Jordan Taylor (Class of 2027)
+1. AP Computer Science A | Computer Science | Mr. Nam | Room 108
+2. Statistics | Math | Mr. Smith | Room 203
+3. American Literature | English | Ms. Wilner | Room 301
+4. US History | History | Mr. Latham | Room 402
+5. Precalculus | Math | Mr. Nam | Room 202
+
+2 - Bailey Mack (Class of 2028)
+1. American Literature | English | Ms. Wilner | Room 301
+2. US History | History | Mr. Latham | Room 402
+3. Physics | Science | Dr. Dixon | Room 208
+4. Statistics | Math | Mr. Smith | Room 203
+5. Precalculus | Math | Mr. Nam | Room 202
+
+
+=== Part B ===
+Alex is enrolled in physics: true
+Bailey is enrolled in physics: true
+
+=== Part C ===
+Alex and Jordan both take Computer Science: true
+Alex and Bailey both take Comp Sci: false
