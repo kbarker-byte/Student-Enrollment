@@ -11,7 +11,7 @@ public class EnrollmentClient {
         Student alex = new Student("Alex", "Morgan", 2028, csA, math, english, history, physics);
         Student jordan = new Student("Jordan", "Taylor", 2027, csB, stats, english, history, math);
         Student bailey = new Student("Bailey", "Mack", 2028, english, history, physics, stats, math);
-
+         
         // Part A - output the students and the courses they take
         System.out.println("=== Part A ===");
         System.out.println(alex);
@@ -31,6 +31,6 @@ public class EnrollmentClient {
                 + (Student.takesSubject(alex, "Computer Science") && Student.takesSubject(jordan, "Computer Science")));
         System.out.println("Alex and Bailey both take Comp Sci: "
                 + (Student.takesSubject(alex, "Computer Science") && Student.takesSubject(bailey, "Computer Science")));
-        System.out.println();
+        System.out.println();  
     }
 }
