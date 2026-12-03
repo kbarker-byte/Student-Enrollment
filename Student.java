@@ -55,6 +55,6 @@ public class Student {
                "2. " + course2 + "\n" +
                "3. " + course3 + "\n" +
                "4. " + course4 + "\n" +
-               "5. " + course5;
+               "5. " + course5 + "\n";
     }
 }
